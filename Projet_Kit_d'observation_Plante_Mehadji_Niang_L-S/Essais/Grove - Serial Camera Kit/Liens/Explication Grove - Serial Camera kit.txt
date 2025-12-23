@@ -1,0 +1,3 @@
+Explication Grove - Serial Camera kit:
+  
+https://wiki.seeedstudio.com/Grove-Serial_Camera_Kit/#hardware-installation

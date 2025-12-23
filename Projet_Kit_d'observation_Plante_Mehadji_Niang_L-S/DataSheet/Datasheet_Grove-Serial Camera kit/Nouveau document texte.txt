@@ -1,0 +1,3 @@
+https://files.seeedstudio.com/wiki/Grove-Serial_Camera_Kit/res/cj-ov528_protocol.pdf
+
+DataSheet du Grove- Serial Camera kit

@@ -1,0 +1,37 @@
+<mxfile host="app.diagrams.net" modified="2024-04-03T13:23:20.505Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36" etag="DJqoBMLWB4lzn3-ohjnx" version="24.2.1" type="device">
+  <diagram name="Page-1" id="LS3I_E81YjK660IIMlwH">
+    <mxGraphModel dx="880" dy="468" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="hPRfxTAnOBqA9SWPqa6z-1" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="200" y="100" width="260" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="hPRfxTAnOBqA9SWPqa6z-9" value="Carte Arduino UNO" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="277.5" y="168.75" width="105" height="42.5" as="geometry" />
+        </mxCell>
+        <mxCell id="hPRfxTAnOBqA9SWPqa6z-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="hPRfxTAnOBqA9SWPqa6z-11" target="hPRfxTAnOBqA9SWPqa6z-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hPRfxTAnOBqA9SWPqa6z-11" value="" style="rounded=0;whiteSpace=wrap;html=1;rotation=90;" vertex="1" parent="1">
+          <mxGeometry x="350" y="120" width="46" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="hPRfxTAnOBqA9SWPqa6z-16" value="&lt;span style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;D2&lt;/b&gt;&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="430" y="60" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="hPRfxTAnOBqA9SWPqa6z-18" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" vertex="1" parent="1">
+          <mxGeometry x="640" y="100" width="110" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="hPRfxTAnOBqA9SWPqa6z-19" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" vertex="1" parent="1">
+          <mxGeometry x="690" y="110" width="50" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="hPRfxTAnOBqA9SWPqa6z-24" value="" style="rounded=0;whiteSpace=wrap;html=1;rotation=90;" vertex="1" parent="1">
+          <mxGeometry x="640" y="114.22" width="30" height="21.56" as="geometry" />
+        </mxCell>
+        <mxCell id="hPRfxTAnOBqA9SWPqa6z-29" value="Temperature &amp;amp;&amp;nbsp;&lt;span style=&quot;background-color: initial;&quot;&gt;humidity sensor&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="610" y="168.75" width="150" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

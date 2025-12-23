@@ -1,0 +1,3 @@
+https://docs.arduino.cc/resources/datasheets/ABX00051-datasheet.pdf
+
+Datasheet de la Nicla Vision.
